@@ -51,6 +51,7 @@ class Presensi extends BaseModel
     /** Tap kartu: hanya NISN yang dikirim; id & tanggal_waktu diisi database. */
     public function tap(): int
     {
+        
         $st = $this->db->prepare('INSERT INTO presensi (nisn) VALUES (:n)');
         $st->execute([':n' => $this->nisn]);
         return (int) $this->db->lastInsertId();

@@ -40,11 +40,8 @@ CREATE TABLE users (
 
 -- SEEDER
 INSERT INTO kelas (nama_kelas, jurusan) VALUES
- ('X PPLG 1',  'Pengembangan Perangkat Lunak dan Gim'),
- ('X PPLG 2',  'Pengembangan Perangkat Lunak dan Gim'),
- ('XI PPLG 1', 'Pengembangan Perangkat Lunak dan Gim'),
- ('XII PPLG 1','Pengembangan Perangkat Lunak dan Gim'),
- ('X TJKT 1',  'Teknik Jaringan Komputer dan Telekomunikasi');
+ ('X PPLG ',  'Pengembangan Perangkat Lunak dan Gim'),
+ ('X TJKT ',  'Teknik Jaringan Komputer dan Telekomunikasi');
 
 -- Akun demo: admin / admin123 (hash bcrypt dari password_hash)
 INSERT INTO users (username, password) VALUES
